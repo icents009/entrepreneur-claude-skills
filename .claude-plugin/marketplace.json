@@ -1,0 +1,44 @@
+{
+  "name": "entrepreneur-claude-skills",
+  "owner": {
+    "name": "mfwarren",
+    "url": "https://github.com/mfwarren"
+  },
+  "metadata": {
+    "description": "Production-ready entrepreneurship skills for Claude Code — marketing, sales, product, operations, finance, and leadership",
+    "version": "1.0.0",
+    "repository": "https://github.com/mfwarren/entrepreneur-claude-skills"
+  },
+  "plugins": [
+    {
+      "name": "marketing-growth",
+      "description": "Copywriting, SEO content, email campaigns, social media, and paid ads for founders",
+      "source": "./skills/marketing-growth"
+    },
+    {
+      "name": "sales-revenue",
+      "description": "Offer creation, cold outreach, pricing strategy, and objection handling",
+      "source": "./skills/sales-revenue"
+    },
+    {
+      "name": "product-strategy",
+      "description": "Market research, competitive analysis, product-market fit, and landing pages",
+      "source": "./skills/product-strategy"
+    },
+    {
+      "name": "operations",
+      "description": "SOP building, hiring playbooks, automation workflows, and delegation frameworks",
+      "source": "./skills/operations"
+    },
+    {
+      "name": "finance",
+      "description": "Financial modeling, pitch decks, unit economics, and fundraising",
+      "source": "./skills/finance"
+    },
+    {
+      "name": "leadership",
+      "description": "Decision frameworks, founder productivity, and team building",
+      "source": "./skills/leadership"
+    }
+  ]
+}

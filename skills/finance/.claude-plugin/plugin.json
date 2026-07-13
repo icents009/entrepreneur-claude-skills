@@ -1,0 +1,12 @@
+{
+  "name": "finance",
+  "description": "Financial modeling, pitch decks, unit economics, and fundraising",
+  "version": "1.0.0",
+  "author": {
+    "name": "mfwarren"
+  },
+  "homepage": "https://github.com/mfwarren/entrepreneur-claude-skills",
+  "repository": "https://github.com/mfwarren/entrepreneur-claude-skills",
+  "license": "MIT",
+  "skills": "./"
+}

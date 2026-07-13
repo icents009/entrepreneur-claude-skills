@@ -1,0 +1,12 @@
+{
+  "name": "sales-revenue",
+  "description": "Offer creation, cold outreach, pricing strategy, and objection handling",
+  "version": "1.0.0",
+  "author": {
+    "name": "mfwarren"
+  },
+  "homepage": "https://github.com/mfwarren/entrepreneur-claude-skills",
+  "repository": "https://github.com/mfwarren/entrepreneur-claude-skills",
+  "license": "MIT",
+  "skills": "./"
+}

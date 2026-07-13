@@ -1,0 +1,12 @@
+{
+  "name": "marketing-growth",
+  "description": "Copywriting, SEO content, email campaigns, social media, and paid ads for founders",
+  "version": "1.0.0",
+  "author": {
+    "name": "mfwarren"
+  },
+  "homepage": "https://github.com/mfwarren/entrepreneur-claude-skills",
+  "repository": "https://github.com/mfwarren/entrepreneur-claude-skills",
+  "license": "MIT",
+  "skills": "./"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "product-strategy",
+  "description": "Market research, competitive analysis, product-market fit, and landing pages",
+  "version": "1.0.0",
+  "author": {
+    "name": "mfwarren"
+  },
+  "homepage": "https://github.com/mfwarren/entrepreneur-claude-skills",
+  "repository": "https://github.com/mfwarren/entrepreneur-claude-skills",
+  "license": "MIT",
+  "skills": "./"
+}
